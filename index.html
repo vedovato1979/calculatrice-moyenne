@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculatrice de moyenne</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Calculatrice de moyenne</h1>
+        <p>Entre tes trois notes sur 20 :</p>
+
+        <input type="number" id="note1" placeholder="Note 1" min="0" max="20" step="0.5">
+        <input type="number" id="note2" placeholder="Note 2" min="0" max="20" step="0.5">
+        <input type="number" id="note3" placeholder="Note 3" min="0" max="20" step="0.5">
+
+        <button onclick="calculerMoyenne()">Calculer</button>
+
+        <p id="resultat"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
